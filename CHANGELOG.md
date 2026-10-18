@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Licensed under the Apache License 2.0 (`Apache-2.0`); it was MIT.
+
 ### Added
 
 - Initial release: `Scry.Engine.MongoDB` -- a real `Scry.Core.EngineBehaviour` implementation over MongoDB, via `mongodb_driver`. Replaces `scry_document`'s own in-memory reference implementation (`Scry.Document.Executor`, a plain `%{path => rows}` map) with genuine collection-backed `DEEP`/`PARENT`/`SIBLINGS`/`ANCESTORS` execution against a real document store -- the `document` kind's first real adapter, closing the same kind of gap `scry_engine_neo4j` closed for `graph` one round earlier. Like `scry_search`/`scry_graph` (replaced by `scry_engine_elasticsearch`/`scry_engine_redisearch`/`scry_engine_neo4j`), `document` has no separate engine tier in its own reference form, so this package implements `Scry.Core.EngineBehaviour` directly too.
